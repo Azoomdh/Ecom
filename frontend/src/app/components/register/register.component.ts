@@ -56,7 +56,8 @@ export class RegisterComponent {
         "password": this.password,
         "retype_password": this.retypePassword,
         "date_of_birth": this.dateOfBirth,
-        "role_id": 1
+        // "role_id": 1
+        "role_id" : 2
     }
     this.userService.register(registerDTO).subscribe({
         next: (apiResponse: ApiResponse) => {

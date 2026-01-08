@@ -5,7 +5,7 @@ spring:
     url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/postgress}
     driver-class-name: org.postgresql.Driver
     username: ${DBMS_USERNAME:postgres}
-    password: ${DBMS_PASSWORD:123456}
+    password: ${DBMS_PASSWORD:a0000}
   jpa:
     show-sql: true
     hibernate:
